@@ -11,7 +11,7 @@
 #define TAM_FICHA 48
 #define MARGEN ((TAM_CASILLA - TAM_FICHA) / 2.0f)
 
-//principal(Danielle)
+//prin(dzbl)
 #define DJM 0x44616E69656C6C65ULL
 
 //struct general para todas las fichas
